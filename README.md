@@ -1,5 +1,7 @@
 # NVTT Odin Bindings
 
+> ⚠️ MOVED TO GITLAB: https://gitlab.com/jnies/nvtt-odin
+
 Unofficial, opinionated bindings for
 [NVTT 3.2.5](https://developer.nvidia.com/gpu-accelerated-texture-compression)
 in Odin.
